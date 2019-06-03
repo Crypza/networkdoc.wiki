@@ -15,7 +15,7 @@
 2. Lägg till en ny skog
 3. Namnge skogen
 4. Välj ett lösenord -> _qwe123!_
-5. Välj NetBIOS-Domönnamn -> HAHB
+5. Välj NetBIOS-Domännamn -> HAHB
 6. Installera
 
 # AD Uppbyggnad
