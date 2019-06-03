@@ -41,5 +41,5 @@
 * Återställ antal misslyckade inloggningsförsök -> 30 (min)
 * Kontot kommer att låsas tills en admin manuellt låser upp kontot
 
-6. Lägg till... "Domänanvändare", "Domängäster" och "Domändatorer" kontrollera namn, blir det understruket så funkar det.
+6. Lägg till "Domänanvändare", "Domängäster" och "Domändatorer" kontrollera namn, blir det understruket så funkar det.
 7. Spara
